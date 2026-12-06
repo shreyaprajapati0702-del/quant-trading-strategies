@@ -6,3 +6,17 @@ venv/
 .ipynb_checkpoints/
 .DS_Store
 .pytest_cache/
+# Downloaded market data
+data/*.csv
+
+# Python environment and cache
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
