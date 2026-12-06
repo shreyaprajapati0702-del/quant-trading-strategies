@@ -40,7 +40,7 @@ Return correlation:
 
 $$
 \rho_{X,Y} =
-\frac{\operatorname{Cov}(r_X,r_Y)}
+\frac{\mathrm{Cov}(r_X,r_Y)}
 {\sigma_X\sigma_Y}
 $$
 
